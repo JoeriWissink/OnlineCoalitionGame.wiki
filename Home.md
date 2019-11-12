@@ -11,3 +11,5 @@ The Online Coalition Game (OCG) has been developed for conducting (online) three
 [Configuring the Online Coalition Game](Configuring-the-Online-Coalition-Game)
 
 [Output variables](Output-variables)
+
+[License](../blob/master/LICENSE)
