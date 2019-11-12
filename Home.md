@@ -5,3 +5,5 @@ The Online Coalition Game (OCG) has been developed for conducting (online) three
 # Table of contents
 
 [Installation](Installation)
+
+[Conducting a study using the Online Coalition Game](Conducting-a-study-using-the-Online-Coalition-Game)
