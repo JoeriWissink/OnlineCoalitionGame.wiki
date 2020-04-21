@@ -1,6 +1,10 @@
 When starting a session of the online coalition game, there are a number of parameters that can be configured.
 
-## Player resources and decision point
+## **Protocol**
+
+Which bargaining protocol is used is determined by the chosen session configuration. To use the one-step Komorita and Meek (1978) display protocol, use `Online Coalition Game One-Step Protocol`. To use the more dynamic Kahan and Helwig (1971) procedure, use `Online Coalition Game One-Step Protocol`.
+
+## **Player resources and decision point**
 
 Configuring `resources_player_A`, `resources_player_B`, and `resources_player_C` determines the amount of resources the different bargainers in a triad have. With `decision_point` you can set a threshold, determining which coalitions can form a coalition. 
 
