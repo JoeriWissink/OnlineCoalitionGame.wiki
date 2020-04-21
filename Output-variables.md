@@ -20,7 +20,7 @@ After an experiment, you will have a large dataset with one row per participant 
 |             | proposed_coalition_player_A/B/C                     | Proposed coalitions of players                                                                     |
 |             | allocation_A_to_B                                   | Proposed allocation of player A to player B                                                        |
 |             | selected_coalition_name_player_A/B/C                | Name of the selected coalition in Phase II                                                         |
-| Group cont  | tentative_selected_coalition_name_player_A          | Name of the selected tentative coalition in Phase II (dynamic protocol)                            |
+|             | tentative_selected_coalition_name_player_A          | Name of the selected tentative coalition in Phase II (dynamic protocol)                            |
 |             | selected_coalition_allocation_A_player_B            | Allocation to player A in the coalition selected by player B                                       |
 |             | tentative_selected coalition_allocation_ A_player_B | Allocation to player A in the coalition selected by player B (dynamic protocol)                    |
 |             | tentative¬_formed_coalition_name                    | Name of formed tentative coalition (dyamic protocol)                                               |
