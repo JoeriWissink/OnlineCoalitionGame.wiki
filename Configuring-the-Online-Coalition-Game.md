@@ -58,10 +58,15 @@ When `comprehension_check` is set to `True`, participants will receive three com
 
 ## **Leave matching**
 
-When `leave_matching` is set to `True`, participants will be forwarded from the matching page to the end of the study after the time limit set in 'leave_timer'.
+When `leave_matching` is set to `True`, participants will be forwarded from the matching page to the end of the study after the time limit set in `leave_timer`.
 
-NB: Using this function requires a landing app in which the following code is added to the last page in 'views.py' (as done in the two introduction apps of the Online Coalition Game):
+NB: Using this function requires a landing app in which the following code is added to the last page in `views.py` (as done in the two introduction apps of the Online Coalition Game):
 
+```
+    def before_next_page(self):
+        import time
+        self.participant.vars['wait_page_arrival'] = time.time()
+```
 
 
 
