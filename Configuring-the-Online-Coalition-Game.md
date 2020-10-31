@@ -56,6 +56,15 @@ Configuring `slider_time` sets the amount of seconds participants will have to c
 
 When `comprehension_check` is set to `True`, participants will receive three comprehension questions concerning the setting.
 
+## **Leave matching**
+
+When `leave_matching` is set to `True`, participants will be forwarded from the matching page to the end of the study after the time limit set in 'leave_timer'.
+
+NB: Using this function requires a landing app in which the following code is added to the last page in 'views.py' (as done in the two introduction apps of the Online Coalition Game):
+
+
+
+
 ## **Number of rounds**
 
 In the OCG, the number of rounds (configured with `num_rounds` in `Online_Coalition_Game\Models.py`, not via the session configuration) determines the maximum number of three-pase rounds participants have to form a coalition. When a coalition is formed, the remaining number of rounds will be skipped. When a coalition is not formed within the number of rounds set, participants will be forwarded to the end of the experiment.
