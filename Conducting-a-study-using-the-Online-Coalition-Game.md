@@ -18,7 +18,7 @@ Due to the real-time interactive nature of the OCG, we recommend setting up a la
 
 ## Matching page
 
- Once participants are forwarded to the actual OCG app, they will reach a matching page. Once three participants are on this page, they will be matched into a triad and continue. However, when participants have waited on the matching page for a specified amount of time—customizable in Online_Coaltion_Game\views.py by changing the variable startwp_timer—participants will have the option to stop their participation and receive the base fee.
+ Once participants are forwarded to the actual OCG app, they will reach a matching page. Once three participants are on this page, they will be matched into a triad and continue. To make sure participants do not wait indefinitely, you can add a time limit to the matching page (enabled by leave_matching and set by leave_timer in the SESSION_CONFIGS, see parameters section) after which participants will go to the end of the study and receive the base fee.
 
 ## Participant idleness/dropout
 
