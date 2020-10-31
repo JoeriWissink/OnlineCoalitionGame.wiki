@@ -68,6 +68,9 @@ NB: Using this function requires a landing app in which the following code is ad
         self.participant.vars['wait_page_arrival'] = time.time()
 ```
 
+## **Leave timer**
+
+Configuring `leave_timer` sets the amount of seconds participants wait to be grouped before being forwarded to end of the study.
 
 
 ## **Number of rounds**
